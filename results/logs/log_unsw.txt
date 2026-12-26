@@ -1,0 +1,5 @@
+unsw.dat 0 1181.1 s
+unsw.dat 1 2267.2 s
+unsw.dat 2 945.1 s
+unsw.dat 3 925.6 s
+unsw.dat 4 927.2 s

@@ -1,0 +1,15 @@
+# Versions used for every result in the paper (Python 3.11.9, Windows 11, NVIDIA RTX 3050 6 GB, CUDA 12.8 build of torch).
+# torch must be the CUDA build matching your driver, e.g.:
+#   pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0
+tabpfn==10.5.0
+tabicl==2.2.1
+lightgbm==4.7.0
+scikit-learn==1.9.1
+pandas==3.1.2
+numpy==2.4.6
+scipy==1.17.1
+matplotlib==3.11.2
+tabulate==0.10.0
+# keel-ds tries to build an old numpy on recent Pythons, so install it separately without dependencies:
+#   pip install --no-deps keel-ds==0.2.5

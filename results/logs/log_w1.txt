@@ -1,0 +1,96 @@
+balanced/raw/chess.dat 0 331.1 s
+balanced/raw/magic.dat 0 188.5 s
+balanced/raw/mushroom.dat 0 279.4 s
+balanced/raw/pima.dat 0 122.7 s
+balanced/raw/spambase.dat 0 537.4 s
+balanced/raw/titanic.dat 0 123.2 s
+imbalanced/raw/kr-vs-k-zero-one_vs_draw.dat 0 160.1 s
+imbalanced/raw/segment0.dat 0 275.3 s
+imbalanced/raw/vehicle0.dat 0 202.7 s
+imbalanced/raw/vehicle2.dat 0 196.1 s
+imbalanced/raw/yeast1.dat 0 159.8 s
+balanced/raw/banana.dat 1 112.6 s
+balanced/raw/german.dat 1 213.5 s
+balanced/raw/mammographic.dat 1 104.3 s
+balanced/raw/phoneme.dat 1 139.5 s
+balanced/raw/ring.dat 1 320.2 s
+balanced/raw/tic-tac-toe.dat 1 140.6 s
+balanced/raw/twonorm.dat 1 310.7 s
+imbalanced/raw/page-blocks0.dat 1 191.2 s
+imbalanced/raw/shuttle-c0-vs-c4.dat 1 175.5 s
+imbalanced/raw/vehicle1.dat 1 199.5 s
+imbalanced/raw/vehicle3.dat 1 198.9 s
+imbalanced/raw/yeast3.dat 1 163.7 s
+balanced/raw/chess.dat 2 333.0 s
+balanced/raw/magic.dat 2 194.0 s
+balanced/raw/mushroom.dat 2 263.7 s
+balanced/raw/pima.dat 2 123.6 s
+balanced/raw/spambase.dat 2 541.1 s
+Traceback (most recent call last):
+  File "E:\sandeep\missed-positives\src\run.py", line 63, in <module>
+    t=time.time();run(f,s,out,done);print(f,s,round(time.time()-t,1),"s",flush=True)
+                  ^^^^^^^^^^^^^^^^^
+  File "E:\sandeep\missed-positives\src\run.py", line 47, in run
+    rec(kind,rate,m,meth,sc(yt,P.fitp(mk,X0,r,Xt,4)),nflip=int(fl.sum()),prec=float(y0[fl].mean()) if fl.any() else None,found=float(fl[(y0==1)&(s==0)].mean()))
+                               ^^^^^^^^^^^^^^^^^^^^
+  File "E:\sandeep\missed-positives\src\..\pilot.py", line 31, in fitp
+    def fitp(mk,X,s,Xt,n): return mk(n).fit(X,s).predict_proba(Xt)[:,1]
+                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+IndexError: index 1 is out of bounds for axis 1 with size 1
+balanced/raw/chess.dat 0 0.2 s
+balanced/raw/magic.dat 0 0.1 s
+balanced/raw/mushroom.dat 0 0.1 s
+balanced/raw/pima.dat 0 0.1 s
+balanced/raw/spambase.dat 0 0.1 s
+balanced/raw/titanic.dat 0 0.1 s
+imbalanced/raw/kr-vs-k-zero-one_vs_draw.dat 0 0.1 s
+imbalanced/raw/segment0.dat 0 0.1 s
+imbalanced/raw/vehicle0.dat 0 0.1 s
+imbalanced/raw/vehicle2.dat 0 0.1 s
+imbalanced/raw/yeast1.dat 0 0.1 s
+balanced/raw/banana.dat 1 0.1 s
+balanced/raw/german.dat 1 0.1 s
+balanced/raw/mammographic.dat 1 0.1 s
+balanced/raw/phoneme.dat 1 0.1 s
+balanced/raw/ring.dat 1 0.1 s
+balanced/raw/tic-tac-toe.dat 1 0.1 s
+balanced/raw/twonorm.dat 1 0.1 s
+imbalanced/raw/page-blocks0.dat 1 0.1 s
+imbalanced/raw/shuttle-c0-vs-c4.dat 1 0.1 s
+imbalanced/raw/vehicle1.dat 1 0.1 s
+imbalanced/raw/vehicle3.dat 1 0.1 s
+imbalanced/raw/yeast3.dat 1 0.1 s
+balanced/raw/chess.dat 2 0.1 s
+balanced/raw/magic.dat 2 0.1 s
+balanced/raw/mushroom.dat 2 0.1 s
+balanced/raw/pima.dat 2 0.1 s
+balanced/raw/spambase.dat 2 0.1 s
+balanced/raw/titanic.dat 2 6.1 s
+imbalanced/raw/kr-vs-k-zero-one_vs_draw.dat 2 69.3 s
+imbalanced/raw/segment0.dat 2 133.9 s
+imbalanced/raw/vehicle0.dat 2 102.5 s
+imbalanced/raw/vehicle2.dat 2 104.4 s
+imbalanced/raw/yeast1.dat 2 83.8 s
+balanced/raw/banana.dat 3 56.8 s
+balanced/raw/german.dat 3 123.2 s
+balanced/raw/mammographic.dat 3 53.3 s
+balanced/raw/phoneme.dat 3 73.1 s
+balanced/raw/ring.dat 3 172.1 s
+balanced/raw/tic-tac-toe.dat 3 63.2 s
+balanced/raw/twonorm.dat 3 171.6 s
+imbalanced/raw/page-blocks0.dat 3 100.4 s
+imbalanced/raw/shuttle-c0-vs-c4.dat 3 88.0 s
+imbalanced/raw/vehicle1.dat 3 104.5 s
+imbalanced/raw/vehicle3.dat 3 104.0 s
+imbalanced/raw/yeast3.dat 3 84.1 s
+balanced/raw/chess.dat 4 178.4 s
+balanced/raw/magic.dat 4 104.8 s
+balanced/raw/mushroom.dat 4 147.5 s
+balanced/raw/pima.dat 4 62.5 s
+balanced/raw/spambase.dat 4 310.7 s
+balanced/raw/titanic.dat 4 59.8 s
+imbalanced/raw/kr-vs-k-zero-one_vs_draw.dat 4 77.6 s
+imbalanced/raw/segment0.dat 4 152.1 s
+imbalanced/raw/vehicle0.dat 4 104.2 s
+imbalanced/raw/vehicle2.dat 4 104.1 s
+imbalanced/raw/yeast1.dat 4 84.1 s
